@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "rtsi"
+version = "1.0.0"
+displayName = "Recruits Target Interval"
+description = "Makes Recruits scan for targets every 30 ticks (configurable), replacing the built-in 20/60 tick values."
+
+[[mixins]]
+config = "rtsi.mixins.json"
+
+[[dependencies.rtsi]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rtsi]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rtsi]]
+modId = "recruits"
+type = "required"
+versionRange = "[1.15.2,)"
+ordering = "AFTER"
+side = "BOTH"
